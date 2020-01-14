@@ -1,1 +1,0 @@
-[HOME](https://github.com/devtarek/here-poi/wiki)
